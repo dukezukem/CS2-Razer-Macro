@@ -1,4 +1,4 @@
-# Counter-Strike 2 - Razer recoil macros (all full-auto guns)
+# CS2 Razer Macro - Counter-Strike 2 recoil macros (all full-auto guns)
 
 This pack has a Razer Synapse macro for every full-auto gun in CS2 that has a fixed spray pattern. A macro holds the left mouse button for one full magazine and pulls the mouse along the gun's spray pattern, so the bullets stay on target.
 
